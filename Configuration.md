@@ -24,4 +24,4 @@ To configure this provider locally you can follow the next steps in order:
   7.4 Authorized redirect URIs: `http://localhost:8080/auth/google/callback` (default configuration in platypus for the redirection)
 8. Click on _Create_
 9. It will prompt you the values for the ClientID and Secret, copy them if you want but don't worry if you loose that information. If you enter again in the ID it will show you that info.
-10. Now you have the provider's info. To configure platypus with it just go to the root of the project and at the bottom of the _config.yaml_ you can fill the variables `google.clientId` and `google.clientSecret`.
+10. Now you have the provider's info. To configure platypus with it just go to the root of the project and at the bottom of the _config.yaml_ you can fill the variables `google.clientId` and `google.clientSecret`. **IMPORTANT**: remember not upload this change.
